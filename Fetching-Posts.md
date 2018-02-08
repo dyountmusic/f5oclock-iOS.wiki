@@ -7,8 +7,8 @@ Moving forward I intend to implement support for a direct call to reddit which w
 URLs Examples:## 
 
 - [Current] www.f5oclock.com/getPosts
-- [ ] https://www.reddit.com/r/politics/rising.json?sort=new
-- [ ] https://www.reddit.com/r/politics/search.json?q=&restrict_sr=on&sort=hot&t=hour
+- https://www.reddit.com/r/politics/rising.json?sort=new
+- https://www.reddit.com/r/politics/search.json?q=&restrict_sr=on&sort=hot&t=hour
 
 
 # Internal Models
