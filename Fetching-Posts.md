@@ -4,7 +4,7 @@ Currently the app leverages a call to the f5oclock.com site directly.
 
 Moving forward I intend to implement support for a direct call to reddit which will allow for custom calls in the future.
 
-##URLs Examples:
+## URLs Examples:
 
 - www.f5oclock.com/getPosts [Current]
 - https://www.reddit.com/r/politics/rising.json?sort=new
