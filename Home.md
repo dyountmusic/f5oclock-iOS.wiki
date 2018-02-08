@@ -3,4 +3,4 @@
 * [Overview](https://github.com/dyountmusic/f5oclock-iOS/wiki/Overview)
 
 * API and Internal Models
-** [Fetching Posts](https://github.com/dyountmusic/f5oclock-iOS/wiki/Fetching-Posts)
+⋅⋅* [Fetching Posts](https://github.com/dyountmusic/f5oclock-iOS/wiki/Fetching-Posts)
