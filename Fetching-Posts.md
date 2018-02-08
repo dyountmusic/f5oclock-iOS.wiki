@@ -6,11 +6,11 @@ Moving forward I intend to implement support for a direct call to reddit which w
 
 URLs Examples:## 
 
-- [Current] www.f5oclock.com/getPosts
+- www.f5oclock.com/getPosts [Current]
 - https://www.reddit.com/r/politics/rising.json?sort=new
 - https://www.reddit.com/r/politics/search.json?q=&restrict_sr=on&sort=hot&t=hour
 
 
 # Internal Models
 
-The JSON Model folder contains the objects which are parsed from the call to API. Currently the only model object we use is a simple `Post` object.
+The JSON Model folder contains the objects which are parsed from the call to API. Currently the only model object we use is a simple `Post` object. This contains all the parsed data from the call such as title of post, upvote count, and other fun stats which we currently do not use fully.
