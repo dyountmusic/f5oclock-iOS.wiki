@@ -6,8 +6,8 @@ Moving forward I intend to implement support for a direct call to reddit which w
 
 ## URLs Examples:
 
-- www.f5oclock.com/getPosts [Current]
-- https://www.reddit.com/r/politics/rising.json?sort=new
+- www.f5oclock.com/getPosts 
+- https://www.reddit.com/r/politics/rising.json?sort=new [Current]
 - https://www.reddit.com/r/politics/search.json?q=&restrict_sr=on&sort=hot&t=hour
 
 
