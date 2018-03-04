@@ -1,8 +1,6 @@
 # API Fetching Process
 
-Currently the app leverages a call to the f5oclock.com site directly.
-
-Moving forward I intend to implement support for a direct call to reddit which will allow for custom calls in the future.
+Currently the app leverages a call to the reddit API directly.
 
 ## URLs Examples:
 
